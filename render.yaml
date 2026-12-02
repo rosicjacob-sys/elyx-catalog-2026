@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: elyx-catalog-2026
+    runtime: static
+    buildCommand: python3 build.py
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /images/*
+        name: Cache-Control
+        value: public, max-age=300, must-revalidate
+      - path: /thumbs/*
+        name: Cache-Control
+        value: public, max-age=300, must-revalidate
+      - path: /downloads/*.zip
+        name: Content-Disposition
+        value: attachment
+      - path: /downloads/*.zip
+        name: Cache-Control
+        value: public, max-age=300, must-revalidate

@@ -1,0 +1,1636 @@
+{
+  "runDate": "2026-12-01",
+  "templates": [
+    {
+      "code": "T0",
+      "slug": "main-white",
+      "title": "Main White-Background Hero"
+    },
+    {
+      "code": "T1",
+      "slug": "multi-angle",
+      "title": "Multi-Angle Studio Hero"
+    },
+    {
+      "code": "T2",
+      "slug": "brand-standard",
+      "title": "4-Pillar Brand Standard Card"
+    },
+    {
+      "code": "T3",
+      "slug": "ice-storage",
+      "title": "Ice-Block Storage & Refrigeration Guide"
+    },
+    {
+      "code": "T4",
+      "slug": "cad-plate",
+      "title": "Precision CAD Technical Patent Plate"
+    },
+    {
+      "code": "T5",
+      "slug": "watch-glass",
+      "title": "Watch-Glass Powder & Composition"
+    }
+  ],
+  "products": [
+    {
+      "id": "ghk-cu",
+      "slug": "ghk-cu",
+      "displayName": "GHK-Cu",
+      "bionovaName": "GHK-Cu",
+      "elyxName": "GHK-Cu",
+      "bionovaSize": "50mg",
+      "elyxSize": "50mg",
+      "allSizes": [
+        "50mg",
+        "100mg"
+      ],
+      "priority": 1,
+      "category": "Anti-Aging & Matrix",
+      "form": "lyophilized",
+      "appearance": "vivid copper-blue lyophilized powder",
+      "formula": "C14H22CuN6O4",
+      "descriptor": "Copper-Binding Tripeptide",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120746",
+        "purity": "99.15%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280178",
+        "purity": "99.55%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "glow",
+      "slug": "glow",
+      "displayName": "GLOW Blend",
+      "bionovaName": "GLOW Blend",
+      "elyxName": "GLOW",
+      "bionovaSize": "70mg",
+      "elyxSize": "70mg",
+      "allSizes": [
+        "70mg"
+      ],
+      "priority": 1,
+      "category": "Anti-Aging Research Blend",
+      "form": "lyophilized",
+      "appearance": "vivid copper-blue lyophilized powder",
+      "formula": "GHK-Cu 50 + BPC-157 10 + TB-500 10 mg",
+      "descriptor": "Tri-Peptide Research Blend",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120752",
+        "purity": "99.58%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": null
+    },
+    {
+      "id": "klow",
+      "slug": "klow",
+      "displayName": "KLOW Blend",
+      "bionovaName": "KLOW Blend",
+      "elyxName": "KLOW",
+      "bionovaSize": "80mg",
+      "elyxSize": "80mg",
+      "allSizes": [
+        "80mg"
+      ],
+      "priority": 1,
+      "category": "Anti-Aging & Matrix Blend",
+      "form": "lyophilized",
+      "appearance": "vivid copper-blue lyophilized powder",
+      "formula": "GHK-Cu 50 + BPC 10 + TB 10 + KPV 10 mg",
+      "descriptor": "Quad-Peptide Research Blend",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120764",
+        "purity": "99.74%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280169",
+        "purity": "99.73%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "bpc-157",
+      "slug": "bpc-157",
+      "displayName": "BPC-157",
+      "bionovaName": "BPC-157",
+      "elyxName": "BPC-157",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "priority": 1,
+      "category": "Recovery Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C62H98N16O22",
+      "descriptor": "Synthetic Pentadecapeptide",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120740",
+        "purity": "99.24%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280172",
+        "purity": "99.39%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "tb-500",
+      "slug": "tb-500",
+      "displayName": "TB-500",
+      "bionovaName": "TB-500",
+      "elyxName": "TB-500",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 1,
+      "category": "Recovery Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C212H350N56O78S",
+      "descriptor": "Thymosin Beta-4 Fragment",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120735",
+        "purity": "97.16%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280183",
+        "purity": "98.39%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "wolverine-blend",
+      "slug": "wolverine-blend",
+      "displayName": "BPC-157 + TB-500",
+      "bionovaName": "BPC-157 + TB-500 (Wolverine)",
+      "elyxName": "BPC-157 + TB-500",
+      "bionovaSize": "20mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "10mg",
+        "20mg"
+      ],
+      "priority": 1,
+      "category": "Recovery Blend",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "BPC-157 + TB-500 Dual Blend",
+      "descriptor": "Dual Recovery Peptide Blend",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120749",
+        "purity": "99.59%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": null
+    },
+    {
+      "id": "retatrutide",
+      "slug": "retatrutide",
+      "displayName": "Retatrutide",
+      "bionovaName": "RT20 (GLP-3)",
+      "elyxName": "GLP-3 Reta",
+      "bionovaSize": "20mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg",
+        "15mg",
+        "20mg",
+        "30mg",
+        "40mg",
+        "60mg"
+      ],
+      "priority": 1,
+      "category": "Metabolic Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C221H342N46O68",
+      "descriptor": "Triple GLP-1 / GIP / Glucagon Agonist",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": {
+        "batch": "Elyx2609280174",
+        "purity": "99.58%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "tirzepatide",
+      "slug": "tirzepatide",
+      "displayName": "Tirzepatide",
+      "bionovaName": "Tirzepatide",
+      "elyxName": "Tirzepatide",
+      "bionovaSize": "20mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg",
+        "15mg",
+        "20mg",
+        "30mg",
+        "40mg",
+        "50mg",
+        "60mg"
+      ],
+      "priority": 1,
+      "category": "Metabolic Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C225H348N48O68",
+      "descriptor": "Dual GIP / GLP-1 Receptor Agonist",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120741",
+        "purity": "99.89%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280181",
+        "purity": "99.91%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "semaglutide",
+      "slug": "semaglutide",
+      "displayName": "Semaglutide",
+      "bionovaName": "Semaglutide",
+      "elyxName": "Semaglutide",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "2mg",
+        "5mg",
+        "10mg",
+        "15mg",
+        "20mg",
+        "30mg"
+      ],
+      "priority": 1,
+      "category": "Metabolic Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C187H291N45O59",
+      "descriptor": "GLP-1 Receptor Agonist",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": {
+        "batch": "Elyx2512160143",
+        "purity": "99.93%",
+        "date": "12/18/2025"
+      }
+    },
+    {
+      "id": "cjc-ipamorelin",
+      "slug": "cjc-ipamorelin",
+      "displayName": "CJC-1295 + Ipamorelin",
+      "bionovaName": "CJC-1295 + Ipamorelin",
+      "elyxName": "CJC No DAC + Ipamorelin",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 1,
+      "category": "GH Secretagogue Blend",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "CJC-1295 No DAC + Ipamorelin",
+      "descriptor": "Dual GHRH / Ghrelin Agonist Blend",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120739",
+        "purity": "99.95%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280168",
+        "purity": "99.40%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "tesamorelin",
+      "slug": "tesamorelin",
+      "displayName": "Tesamorelin",
+      "bionovaName": "Tesamorelin",
+      "elyxName": "Tesamorelin",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "priority": 1,
+      "category": "Metabolic & GH Axis",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C221H366N72O67S",
+      "descriptor": "Stabilized GHRH Analog",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120755",
+        "purity": "99.83%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": null
+    },
+    {
+      "id": "nad-plus",
+      "slug": "nad-plus",
+      "displayName": "NAD+",
+      "bionovaName": "NAD+",
+      "elyxName": "NAD+",
+      "bionovaSize": "500mg",
+      "elyxSize": "1000mg",
+      "allSizes": [
+        "500mg",
+        "1000mg"
+      ],
+      "priority": 1,
+      "category": "Longevity & Coenzyme",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C21H27N7O14P2",
+      "descriptor": "Nicotinamide Adenine Dinucleotide",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120743",
+        "purity": "99.94%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280167",
+        "purity": "99.90%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "mots-c",
+      "slug": "mots-c",
+      "displayName": "MOTS-c",
+      "bionovaName": "MOTS-c",
+      "elyxName": "MOTS-c",
+      "bionovaSize": "40mg",
+      "elyxSize": "40mg",
+      "allSizes": [
+        "10mg",
+        "40mg"
+      ],
+      "priority": 1,
+      "category": "Mitochondrial Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C101H152N28O22S2",
+      "descriptor": "Mitochondrial-Derived 16-AA Peptide",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120761",
+        "purity": "99.65%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280176",
+        "purity": "99.62%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "ipamorelin",
+      "slug": "ipamorelin",
+      "displayName": "Ipamorelin",
+      "bionovaName": "Ipamorelin",
+      "elyxName": "Ipamorelin",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 1,
+      "category": "GH Secretagogue",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C38H49N9O5",
+      "descriptor": "Selective Pentapeptide GHS-R Agonist",
+      "onBionova": true,
+      "onElyx": false,
+      "sources": [
+        "bionova",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120742",
+        "purity": "99.83%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": null
+    },
+    {
+      "id": "igf-1-lr3",
+      "slug": "igf-1-lr3",
+      "displayName": "IGF-1 LR3",
+      "bionovaName": "IGF-LR3",
+      "elyxName": "IGF-1 LR3",
+      "bionovaSize": "1mg",
+      "elyxSize": "1mg",
+      "allSizes": [
+        "0.1mg",
+        "1mg"
+      ],
+      "priority": 1,
+      "category": "Growth Factor Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C400H625N111O115S9",
+      "descriptor": "Long Arg3 Insulin-Like Growth Factor-1",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120734",
+        "purity": "99.19%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": null
+    },
+    {
+      "id": "glutathione",
+      "slug": "glutathione",
+      "displayName": "Glutathione",
+      "bionovaName": "Glutathione",
+      "elyxName": "Glutathione",
+      "bionovaSize": "1500mg",
+      "elyxSize": "600mg",
+      "allSizes": [
+        "600mg",
+        "1500mg"
+      ],
+      "priority": 1,
+      "category": "Antioxidant & Redox",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C10H17N3O6S",
+      "descriptor": "Reduced Tripeptide (GSH)",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "melanotan-2",
+      "slug": "melanotan-2",
+      "displayName": "Melanotan II",
+      "bionovaName": "Melanotan II",
+      "elyxName": "Melanotan 2",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "10mg"
+      ],
+      "priority": 1,
+      "category": "Melanocortin Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C50H69N15O9",
+      "descriptor": "Cyclic Alpha-MSH Analog",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "pt-141",
+      "slug": "pt-141",
+      "displayName": "PT-141",
+      "bionovaName": "PT-141",
+      "elyxName": "PT-141",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "10mg"
+      ],
+      "priority": 1,
+      "category": "Melanocortin & Neuro",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C50H68N14O10",
+      "descriptor": "Bremelanotide Heptapeptide",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120738",
+        "purity": "99.92%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": null
+    },
+    {
+      "id": "selank",
+      "slug": "selank",
+      "displayName": "Selank",
+      "bionovaName": "Selank",
+      "elyxName": "Selank",
+      "bionovaSize": "5mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 1,
+      "category": "Nootropic & Neuropeptide",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C33H57N11O9",
+      "descriptor": "Synthetic Tuftsin Heptapeptide",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120737",
+        "purity": "99.31%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280180",
+        "purity": "99.28%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "semax",
+      "slug": "semax",
+      "displayName": "Semax",
+      "bionovaName": "Semax",
+      "elyxName": "Semax",
+      "bionovaSize": "5mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg",
+        "30mg"
+      ],
+      "priority": 1,
+      "category": "Nootropic & Neuropeptide",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C37H51N9O10S",
+      "descriptor": "ACTH (4-10) Heptapeptide Analog",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120736",
+        "purity": "99.66%",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": null
+    },
+    {
+      "id": "bacteriostatic-water",
+      "slug": "bacteriostatic-water",
+      "displayName": "Bacteriostatic Water",
+      "bionovaName": "Bacteriostatic Water",
+      "elyxName": "Bacteriostatic Water",
+      "bionovaSize": "10ml",
+      "elyxSize": "3ml",
+      "allSizes": [
+        "3ml",
+        "10ml",
+        "30ml"
+      ],
+      "priority": 1,
+      "category": "Reconstitution Solvent",
+      "form": "liquid",
+      "appearance": "crystal-clear sterile liquid",
+      "formula": "H2O + 0.9% Benzyl Alcohol",
+      "descriptor": "Sterile USP Reconstitution Water",
+      "onBionova": true,
+      "onElyx": true,
+      "sources": [
+        "bionova",
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": {
+        "batch": "Accession #2608120745",
+        "purity": "Verified",
+        "date": "2026-08-17"
+      },
+      "elyxCoa": {
+        "batch": "Elyx2609280175",
+        "purity": "99.77%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "5-amino-1mq",
+      "slug": "5-amino-1mq",
+      "displayName": "5-Amino-1MQ",
+      "bionovaName": "5-Amino-1MQ",
+      "elyxName": "5-Amino-1MQ",
+      "bionovaSize": "50mg",
+      "elyxSize": "50mg",
+      "allSizes": [
+        "5mg",
+        "10mg",
+        "50mg"
+      ],
+      "priority": 2,
+      "category": "Metabolic Small Molecule",
+      "form": "lyophilized",
+      "appearance": "vivid orange lyophilized powder",
+      "formula": "C10H11N2+",
+      "descriptor": "Selective NNMT Inhibitor",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": {
+        "batch": "Elyx2609280173",
+        "purity": "99.64%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "epithalon",
+      "slug": "epithalon",
+      "displayName": "Epithalon",
+      "bionovaName": "Epithalon",
+      "elyxName": "Epithalon",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "10mg",
+        "50mg"
+      ],
+      "priority": 2,
+      "category": "Longevity & Telomere",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C14H22N4O9",
+      "descriptor": "Ala-Glu-Asp-Gly Tetrapeptide",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "ss-31",
+      "slug": "ss-31",
+      "displayName": "SS-31",
+      "bionovaName": "SS-31",
+      "elyxName": "SS-31",
+      "bionovaSize": "50mg",
+      "elyxSize": "50mg",
+      "allSizes": [
+        "10mg",
+        "50mg"
+      ],
+      "priority": 2,
+      "category": "Mitochondrial Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C32H49N9O5",
+      "descriptor": "Elamipretide Tetrapeptide",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "kpv",
+      "slug": "kpv",
+      "displayName": "KPV",
+      "bionovaName": "KPV",
+      "elyxName": "KPV",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 2,
+      "category": "Inflammatory Signaling",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C16H30N4O4",
+      "descriptor": "Alpha-MSH C-Terminal Tripeptide",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": {
+        "batch": "Elyx2609280182",
+        "purity": "99.73%",
+        "date": "09/28/2026"
+      }
+    },
+    {
+      "id": "dsip",
+      "slug": "dsip",
+      "displayName": "DSIP",
+      "bionovaName": "DSIP",
+      "elyxName": "DSIP",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "5mg",
+        "10mg",
+        "15mg"
+      ],
+      "priority": 2,
+      "category": "Neuropeptide Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C35H48N10O15",
+      "descriptor": "Delta Sleep-Inducing Nonapeptide",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "aod-9604",
+      "slug": "aod-9604",
+      "displayName": "AOD-9604",
+      "bionovaName": "AOD-9604",
+      "elyxName": "AOD-9604",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 2,
+      "category": "Lipolysis Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C78H123N23O23S2",
+      "descriptor": "hGH Fragment 176-191 Analog",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "ahk-cu",
+      "slug": "ahk-cu",
+      "displayName": "AHK-Cu",
+      "bionovaName": "AHK-Cu",
+      "elyxName": "AHK-Cu",
+      "bionovaSize": "100mg",
+      "elyxSize": "100mg",
+      "allSizes": [
+        "50mg",
+        "100mg"
+      ],
+      "priority": 2,
+      "category": "Anti-Aging & Follicle",
+      "form": "lyophilized",
+      "appearance": "vivid copper-blue lyophilized powder",
+      "formula": "C15H26CuN6O4",
+      "descriptor": "Ala-His-Lys Copper Tripeptide",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "kisspeptin-10",
+      "slug": "kisspeptin-10",
+      "displayName": "Kisspeptin-10",
+      "bionovaName": "Kisspeptin-10",
+      "elyxName": "Kisspeptin-10",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 2,
+      "category": "Endocrine Axis Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C63H83N17O14",
+      "descriptor": "KISS1R Decapeptide Ligand",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "hcg",
+      "slug": "hcg",
+      "displayName": "HCG",
+      "bionovaName": "HCG",
+      "elyxName": "HCG",
+      "bionovaSize": "5000iu",
+      "elyxSize": "5000iu",
+      "allSizes": [
+        "5000iu",
+        "10000iu"
+      ],
+      "priority": 2,
+      "category": "Gonadotropin Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "Glycoprotein Heterodimer",
+      "descriptor": "Human Chorionic Gonadotropin",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "florida"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "l-carnitine",
+      "slug": "l-carnitine",
+      "displayName": "L-Carnitine",
+      "bionovaName": "L-Carnitine",
+      "elyxName": "L-Carnitine",
+      "bionovaSize": "500mg",
+      "elyxSize": "500mg",
+      "allSizes": [
+        "500mg",
+        "600mg"
+      ],
+      "priority": 2,
+      "category": "Metabolic Cofactor",
+      "form": "liquid",
+      "appearance": "crystal-clear sterile liquid",
+      "formula": "C7H15NO3",
+      "descriptor": "Levocarnitine Sterile Solution",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": {
+        "batch": "Elyx2512160151",
+        "purity": "99.92%",
+        "date": "12/18/2025"
+      }
+    },
+    {
+      "id": "acetic-acid-water",
+      "slug": "acetic-acid-water",
+      "displayName": "Acetic Acid 0.6%",
+      "bionovaName": "Acetic Acid 0.6%",
+      "elyxName": "Acetic Acid 0.6%",
+      "bionovaSize": "10ml",
+      "elyxSize": "10ml",
+      "allSizes": [
+        "3ml",
+        "10ml"
+      ],
+      "priority": 2,
+      "category": "Reconstitution Solvent",
+      "form": "liquid",
+      "appearance": "crystal-clear sterile liquid",
+      "formula": "0.6% CH3COOH in Sterile H2O",
+      "descriptor": "Sterile 0.6% Acetic Acid Diluent",
+      "onBionova": false,
+      "onElyx": true,
+      "sources": [
+        "elyx",
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "cagrilintide",
+      "slug": "cagrilintide",
+      "displayName": "Cagrilintide",
+      "bionovaName": "Cagrilintide",
+      "elyxName": "Cagrilintide",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "Metabolic Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C194H312N54O59S2",
+      "descriptor": "Long-Acting Amylin Analog",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "cagrisema",
+      "slug": "cagrisema",
+      "displayName": "Cagrilintide + Semaglutide",
+      "bionovaName": "Cagrilintide + Semaglutide",
+      "elyxName": "Cagrilintide + Semaglutide",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "Metabolic Blend",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "Cagrilintide + Semaglutide Blend",
+      "descriptor": "Dual Amylin / GLP-1 Research Blend",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "cjc-1295-no-dac",
+      "slug": "cjc-1295-no-dac",
+      "displayName": "CJC-1295 (No DAC)",
+      "bionovaName": "CJC-1295 (No DAC)",
+      "elyxName": "CJC-1295 (No DAC)",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "GH Secretagogue",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C152H252N44O42",
+      "descriptor": "Mod GRF (1-29) Tetrasubstituted",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "cjc-1295-dac",
+      "slug": "cjc-1295-dac",
+      "displayName": "CJC-1295 (With DAC)",
+      "bionovaName": "CJC-1295 (With DAC)",
+      "elyxName": "CJC-1295 (With DAC)",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "2mg",
+        "5mg"
+      ],
+      "priority": 3,
+      "category": "GH Secretagogue",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C165H269N47O46",
+      "descriptor": "GHRH (1-29) Drug Affinity Complex",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "sermorelin",
+      "slug": "sermorelin",
+      "displayName": "Sermorelin",
+      "bionovaName": "Sermorelin",
+      "elyxName": "Sermorelin",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "GH Secretagogue",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C149H246N44O42S",
+      "descriptor": "GHRH (1-29) Acetate Fragment",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "ghrp-2",
+      "slug": "ghrp-2",
+      "displayName": "GHRP-2",
+      "bionovaName": "GHRP-2",
+      "elyxName": "GHRP-2",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "GH Secretagogue",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C45H55N9O6",
+      "descriptor": "Pralmorelin Synthetic Hexapeptide",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "ghrp-6",
+      "slug": "ghrp-6",
+      "displayName": "GHRP-6",
+      "bionovaName": "GHRP-6",
+      "elyxName": "GHRP-6",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "GH Secretagogue",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C46H56N12O6",
+      "descriptor": "Ghrelin-Mimetic Hexapeptide",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "florida"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "hexarelin",
+      "slug": "hexarelin",
+      "displayName": "Hexarelin",
+      "bionovaName": "Hexarelin",
+      "elyxName": "Hexarelin",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "GH Secretagogue",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C47H58N12O6",
+      "descriptor": "Examorelin Synthetic Hexapeptide",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "florida"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "thymosin-alpha-1",
+      "slug": "thymosin-alpha-1",
+      "displayName": "Thymosin Alpha-1",
+      "bionovaName": "Thymosin Alpha-1",
+      "elyxName": "Thymosin Alpha-1",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "Immunomodulatory Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C129H215N33O55",
+      "descriptor": "28-Amino-Acid Thymic Peptide",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "thymalin",
+      "slug": "thymalin",
+      "displayName": "Thymalin",
+      "bionovaName": "Thymalin",
+      "elyxName": "Thymalin",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "Thymic Bioregulator",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "Thymic Peptide Complex",
+      "descriptor": "Thymic Bioregulator Peptide",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "ll-37",
+      "slug": "ll-37",
+      "displayName": "LL-37",
+      "bionovaName": "LL-37",
+      "elyxName": "LL-37",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "Antimicrobial Peptide",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C205H340N60O53",
+      "descriptor": "Human Cathelicidin 37-AA Peptide",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "florida"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "vip",
+      "slug": "vip",
+      "displayName": "VIP",
+      "bionovaName": "VIP",
+      "elyxName": "VIP",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "5mg",
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "Neuropeptide & Vascular",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C147H238N44O42S",
+      "descriptor": "Vasoactive Intestinal Peptide",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "oxytocin",
+      "slug": "oxytocin",
+      "displayName": "Oxytocin",
+      "bionovaName": "Oxytocin",
+      "elyxName": "Oxytocin",
+      "bionovaSize": "2mg",
+      "elyxSize": "2mg",
+      "allSizes": [
+        "2mg"
+      ],
+      "priority": 3,
+      "category": "Neuropeptide Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C43H66N12O12S2",
+      "descriptor": "Cyclic Nonapeptide Hormone Analog",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "snap-8",
+      "slug": "snap-8",
+      "displayName": "SNAP-8",
+      "bionovaName": "SNAP-8",
+      "elyxName": "SNAP-8",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "Dermal & Cosmetic Peptide",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C41H70N16O16S",
+      "descriptor": "Acetyl Octapeptide-3",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "slu-pp-332",
+      "slug": "slu-pp-332",
+      "displayName": "SLU-PP-332",
+      "bionovaName": "SLU-PP-332",
+      "elyxName": "SLU-PP-332",
+      "bionovaSize": "5mg",
+      "elyxSize": "5mg",
+      "allSizes": [
+        "5mg"
+      ],
+      "priority": 3,
+      "category": "Metabolic Small Molecule",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C18H14N2O2",
+      "descriptor": "Pan-ERR Receptor Agonist",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "cerebrolysin",
+      "slug": "cerebrolysin",
+      "displayName": "Cerebrolysin",
+      "bionovaName": "Cerebrolysin",
+      "elyxName": "Cerebrolysin",
+      "bionovaSize": "60mg",
+      "elyxSize": "60mg",
+      "allSizes": [
+        "60mg"
+      ],
+      "priority": 3,
+      "category": "Neurotrophic Research",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "Neuropeptide Complex",
+      "descriptor": "Neurotrophic Peptide Preparation",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal",
+        "lexar"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "melatonin",
+      "slug": "melatonin",
+      "displayName": "Melatonin",
+      "bionovaName": "Melatonin",
+      "elyxName": "Melatonin",
+      "bionovaSize": "10mg",
+      "elyxSize": "10mg",
+      "allSizes": [
+        "10mg"
+      ],
+      "priority": 3,
+      "category": "Circadian & Antioxidant",
+      "form": "lyophilized",
+      "appearance": "pure snow-white lyophilized powder",
+      "formula": "C13H16N2O2",
+      "descriptor": "N-Acetyl-5-Methoxytryptamine",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "lemon-bottle",
+      "slug": "lemon-bottle",
+      "displayName": "Lemon Bottle",
+      "bionovaName": "Lemon Bottle",
+      "elyxName": "Lemon Bottle",
+      "bionovaSize": "10ml",
+      "elyxSize": "10ml",
+      "allSizes": [
+        "10ml"
+      ],
+      "priority": 3,
+      "category": "Lipolytic Research Blend",
+      "form": "liquid",
+      "appearance": "crystal-clear sterile liquid",
+      "formula": "Riboflavin + Lecithin + Bromelain",
+      "descriptor": "Lipolytic Research Formulation",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "lipo-c",
+      "slug": "lipo-c",
+      "displayName": "Lipo-C",
+      "bionovaName": "Lipo-C",
+      "elyxName": "Lipo-C",
+      "bionovaSize": "10ml",
+      "elyxSize": "10ml",
+      "allSizes": [
+        "10ml"
+      ],
+      "priority": 3,
+      "category": "Lipotropic Research",
+      "form": "liquid",
+      "appearance": "crystal-clear sterile liquid",
+      "formula": "Methionine + Inositol + Choline",
+      "descriptor": "MIC Lipotropic Research Blend",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "lipo-c-b-vitamins",
+      "slug": "lipo-c-b-vitamins",
+      "displayName": "Lipo-C + B Vitamins",
+      "bionovaName": "Lipo-C + B Vitamins",
+      "elyxName": "Lipo-C + B Vitamins",
+      "bionovaSize": "10ml",
+      "elyxSize": "10ml",
+      "allSizes": [
+        "10ml"
+      ],
+      "priority": 3,
+      "category": "Lipotropic Cofactor Blend",
+      "form": "liquid",
+      "appearance": "ruby-red sterile liquid",
+      "formula": "MIC + B12 / B-Complex Solution",
+      "descriptor": "Lipotropic & B-Vitamin Complex",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    },
+    {
+      "id": "sterile-water",
+      "slug": "sterile-water",
+      "displayName": "Sterile Water",
+      "bionovaName": "Sterile Water",
+      "elyxName": "Sterile Water",
+      "bionovaSize": "10ml",
+      "elyxSize": "10ml",
+      "allSizes": [
+        "3ml",
+        "10ml"
+      ],
+      "priority": 3,
+      "category": "Reconstitution Solvent",
+      "form": "liquid",
+      "appearance": "crystal-clear sterile liquid",
+      "formula": "Sterile Pyrogen-Free H2O",
+      "descriptor": "USP Sterile Research Water",
+      "onBionova": false,
+      "onElyx": false,
+      "sources": [
+        "montreal"
+      ],
+      "bionovaCoa": null,
+      "elyxCoa": null
+    }
+  ]
+}
