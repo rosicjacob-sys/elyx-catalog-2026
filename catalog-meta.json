@@ -523,7 +523,7 @@
       "formula": "C38H49N9O5",
       "descriptor": "Selective Pentapeptide GHS-R Agonist",
       "onBionova": true,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "bionova",
         "montreal",
@@ -1016,7 +1016,7 @@
       "formula": "Glycoprotein Heterodimer",
       "descriptor": "Human Chorionic Gonadotropin",
       "onBionova": false,
-      "onElyx": true,
+      "onElyx": false,
       "sources": [
         "elyx",
         "florida"
@@ -1101,7 +1101,7 @@
       "formula": "C194H312N54O59S2",
       "descriptor": "Long-Acting Amylin Analog",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1128,7 +1128,7 @@
       "formula": "Cagrilintide + Semaglutide Blend",
       "descriptor": "Dual Amylin / GLP-1 Research Blend",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1155,7 +1155,7 @@
       "formula": "C152H252N44O42",
       "descriptor": "Mod GRF (1-29) Tetrasubstituted",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1182,7 +1182,7 @@
       "formula": "C165H269N47O46",
       "descriptor": "GHRH (1-29) Drug Affinity Complex",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1209,7 +1209,7 @@
       "formula": "C149H246N44O42S",
       "descriptor": "GHRH (1-29) Acetate Fragment",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1236,7 +1236,7 @@
       "formula": "C45H55N9O6",
       "descriptor": "Pralmorelin Synthetic Hexapeptide",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1263,7 +1263,7 @@
       "formula": "C46H56N12O6",
       "descriptor": "Ghrelin-Mimetic Hexapeptide",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "florida"
@@ -1289,7 +1289,7 @@
       "formula": "C47H58N12O6",
       "descriptor": "Examorelin Synthetic Hexapeptide",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "florida"
       ],
@@ -1315,7 +1315,7 @@
       "formula": "C129H215N33O55",
       "descriptor": "28-Amino-Acid Thymic Peptide",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1341,7 +1341,7 @@
       "formula": "Thymic Peptide Complex",
       "descriptor": "Thymic Bioregulator Peptide",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1368,7 +1368,7 @@
       "formula": "C205H340N60O53",
       "descriptor": "Human Cathelicidin 37-AA Peptide",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "florida"
       ],
@@ -1394,7 +1394,7 @@
       "formula": "C147H238N44O42S",
       "descriptor": "Vasoactive Intestinal Peptide",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1420,7 +1420,7 @@
       "formula": "C43H66N12O12S2",
       "descriptor": "Cyclic Nonapeptide Hormone Analog",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1446,7 +1446,7 @@
       "formula": "C41H70N16O16S",
       "descriptor": "Acetyl Octapeptide-3",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1472,7 +1472,7 @@
       "formula": "C18H14N2O2",
       "descriptor": "Pan-ERR Receptor Agonist",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1498,7 +1498,7 @@
       "formula": "Neuropeptide Complex",
       "descriptor": "Neurotrophic Peptide Preparation",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal",
         "lexar"
@@ -1524,7 +1524,7 @@
       "formula": "C13H16N2O2",
       "descriptor": "N-Acetyl-5-Methoxytryptamine",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal"
       ],
@@ -1549,7 +1549,7 @@
       "formula": "Riboflavin + Lecithin + Bromelain",
       "descriptor": "Lipolytic Research Formulation",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal"
       ],
@@ -1574,7 +1574,7 @@
       "formula": "Methionine + Inositol + Choline",
       "descriptor": "MIC Lipotropic Research Blend",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal"
       ],
@@ -1599,7 +1599,7 @@
       "formula": "MIC + B12 / B-Complex Solution",
       "descriptor": "Lipotropic & B-Vitamin Complex",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal"
       ],
@@ -1625,7 +1625,7 @@
       "formula": "Sterile Pyrogen-Free H2O",
       "descriptor": "USP Sterile Research Water",
       "onBionova": false,
-      "onElyx": false,
+      "onElyx": true,
       "sources": [
         "montreal"
       ],

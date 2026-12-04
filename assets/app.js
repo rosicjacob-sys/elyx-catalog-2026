@@ -42,6 +42,7 @@ function buildStoreZip(entries) {
   ev.setUint32(0, 0x06054b50, true); ev.setUint16(8, entries.length, true); ev.setUint16(10, entries.length, true);
   ev.setUint32(12, cd, true); ev.setUint32(16, off, true);
   return new Blob([...lp, ...cp, new Uint8Array(eo)], { type: "application/zip" });
+}
 
 async function downloadProductZip(btn) {
   const orig = btn.textContent; btn.disabled = true; btn.textContent = "Packing 6 images...";
@@ -95,5 +96,3 @@ const qInput = document.getElementById("q"); if (qInput) qInput.addEventListener
 const catSel = document.getElementById("catSel"); if (catSel) catSel.addEventListener("change", e => { activeCat = e.target.value; applyFilters(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open"); });
 applyFilters();
-
-}
